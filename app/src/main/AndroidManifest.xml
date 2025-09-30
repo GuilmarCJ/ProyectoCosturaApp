@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+
+    <application
+        android:allowBackup="true"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:fullBackupContent="@xml/backup_rules"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:theme="@style/Theme.CiberCostura"
+        tools:targetApi="31">
+
+        <activity
+            android:name=".MainActivity"
+            android:exported="true"
+            android:screenOrientation="portrait">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <!-- Pantallas del Administrador -->
+        <activity
+            android:name=".admin.DashboardActivity"
+            android:screenOrientation="portrait"
+            android:parentActivityName=".MainActivity" />
+
+        <activity
+            android:name=".admin.GestionTrabajadoresActivity"
+            android:screenOrientation="portrait"
+            android:parentActivityName=".admin.DashboardActivity" />
+
+        <activity
+            android:name=".admin.GestionOperacionesActivity"
+            android:screenOrientation="portrait"
+            android:parentActivityName=".admin.DashboardActivity" />
+
+        <activity
+            android:name=".admin.ControlJornalesActivity"
+            android:screenOrientation="portrait"
+            android:parentActivityName=".admin.DashboardActivity" />
+
+        <activity
+            android:name=".admin.ReportesPagosActivity"
+            android:screenOrientation="portrait"
+            android:parentActivityName=".admin.DashboardActivity" />
+
+        <activity
+            android:name=".admin.ConfiguracionActivity"
+            android:screenOrientation="portrait"
+            android:parentActivityName=".admin.DashboardActivity" />
+
+        <!-- Pantallas del Trabajador -->
+        <activity
+            android:name=".trabajador.RegistroProduccionActivity"
+            android:screenOrientation="portrait"
+            android:parentActivityName=".MainActivity" />
+
+        <activity
+            android:name=".trabajador.HistorialProduccionActivity"
+            android:screenOrientation="portrait"
+            android:parentActivityName=".trabajador.RegistroProduccionActivity" />
+
+    </application>
+
+</manifest>

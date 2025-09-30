@@ -1,0 +1,28 @@
+<resources>
+    <string name="app_name">CiberCostura</string>
+    <string name="produccion_total">Producción Total</string>
+    <string name="trabajadores_activos">Trabajadores Activos</string>
+    <string name="gestion_trabajadores">Gestión de Trabajadores</string>
+    <string name="gestion_operaciones">Gestión de Operaciones</string>
+    <string name="control_jornales">Control de Jornales</string>
+    <string name="reportes_pagos">Reportes y Pagos</string>
+    <string name="configuracion">Configuración</string>
+    <string name="modo_administrador">Modo Administrador</string>
+    <string name="modo_trabajador">Modo Trabajador</string>
+    <string name="registrar_produccion">Registrar Producción</string>
+    <string name="historial_produccion">Historial de Producción</string>
+    <string name="registrar_trabajador">Registrar Trabajador</string>
+    <string name="registrar_operacion">Registrar Operación</string>
+    <string name="registrar_jornal">Registrar Jornal</string>
+    <string name="lista_trabajadores">Lista de Trabajadores</string>
+    <string name="operaciones_registradas">Operaciones Registradas</string>
+    <string name="jornales_dia">Jornales del Día</string>
+    <string name="mi_historial">Mi Historial</string>
+    <string name="ingresos_dia">Ingresos del Día</string>
+    <string name="operaciones_activas">Operaciones Activas</string>
+    <string name="guardar_configuracion">Guardar Configuración</string>
+    <string name="limpiar_datos">Limpiar Datos de Prueba</string>
+    <string name="exportar_excel">Exportar a Excel</string>
+    <string name="generar_reporte_semanal">Reporte Semanal</string>
+    <string name="generar_reporte_mensual">Reporte Mensual</string>
+</resources>
